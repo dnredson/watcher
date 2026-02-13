@@ -1,0 +1,19 @@
+# venv
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# secrets
+*.json
+!entities.example.json
+
+# watcher runtime artifacts
+watcher_state.json
+alerts_queue.jsonl
+*.log
+
+# OS/editor
+.DS_Store
+.vscode/
+.idea/

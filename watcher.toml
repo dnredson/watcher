@@ -1,0 +1,31 @@
+[firebase]
+project_id = "monitor-f49c8"
+credentials_json_path = "./fbkeymonitor.json"
+collection = "telemetry"
+
+[watcher]
+poll_interval_sec = 300
+default_stale_intervals = 3
+default_min_running_containers = 1
+entities_collection = "watcher_entities"
+entities_refresh_sec = 60
+
+
+[notify.email]
+enable = true
+smtp_host = "smtp.gmail.com"
+smtp_port = 587
+starttls = true
+queue_enable = true
+queue_path = "alerts_queue.jsonl"
+state_path = "watcher_state.json"
+cooldown_sec = 900                # guardrail
+reminder_sec = 86400              # 6 horas entre lembretes do mesmo incidente
+send_recovery = true
+
+username = "dnredson@gmail.com"
+password = "pgpenvnnxsrwexib"   # (Gmail: senha de app, não a senha normal)
+from = "dnredson@gmail.com"
+to = ["dnredson@gmail.com"]
+
+
